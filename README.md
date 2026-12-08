@@ -9,7 +9,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,java,html,react,css,nodejs,express,mysql" alt="Minhas Skills" />
+    <img src="https://skillicons.dev/icons?i=ts,js,angular,react,nestjs,nodejs,express,java,spring,python,postgres,mysql,prisma,docker,html,css,git,linux&perline=9" alt="Minhas Skills" />
   </a>
 </p>
 
@@ -17,8 +17,6 @@
 ### Estatísticas
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=fkamag&theme=dracula&locale=pt_BR)](https://git.io/streak-stats)
-
-[![Gráfico de Atividade](https://github-readme-activity-graph.vercel.app/graph?username=fkamag&theme=dracula)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 
 ### Socials
